@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>About Dt. Archana Batra — 3D Nutrition Experience</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+<div id="loader" aria-hidden="true">
+  <div class="loader-ring"></div>
+  <div class="loader-txt">Loading Archana&rsquo;s story…</div>
+</div>
+
+<div id="stage">
+  <canvas id="c"></canvas>
+  <div class="stage-vignette"></div>
+  <div class="stage-grain"></div>
+</div>
+
+<aside class="rail" aria-hidden="true">
+  <ol>
+    <li data-scene="0"><span></span>Story</li>
+    <li data-scene="1"><span></span>Approach</li>
+    <li data-scene="2"><span></span>Care</li>
+    <li data-scene="3"><span></span>Trust</li>
+    <li data-scene="4"><span></span>Next</li>
+  </ol>
+</aside>
+
+<header class="nav">
+  <a class="brand" href="../index.html">
+    <span class="brand-mark">
+      <svg viewBox="0 0 40 40" width="34" height="34"><defs><linearGradient id="lg1" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#7be495"/><stop offset="1" stop-color="#2a9d8f"/></linearGradient></defs><path fill="url(#lg1)" d="M20 3c9.4 0 17 7.6 17 17s-7.6 17-17 17S3 29.4 3 20 10.6 3 20 3zm-2 8v10.5h10.5A10.5 10.5 0 0 0 18 11z"/></svg>
+    </span>
+    <span class="brand-txt">Dt. Archana <em>Batra</em></span>
+  </a>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="programs.html">Programs</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html" class="cta">Book Consult →</a>
+  </nav>
+</header>
+
+<main class="scroll-wrap">
+  <section class="scene page-hero" id="scene-0">
+    <p class="eyebrow"><span></span> About the Doctor</p>
+    <h1>A dietitian who <em>listens</em> before she prescribes.</h1>
+    <p class="lede">Fifteen years, ten thousand plans, one philosophy: food is medicine — but only when it fits your life.</p>
+  </section>
+
+  <section class="scene" id="scene-1">
+    <div class="section-head">
+      <p class="eyebrow"><span></span> Philosophy</p>
+      <h2>Nutrition is <em>personal</em>, not a template.</h2>
+    </div>
+    <div class="two-col">
+      <div>
+        <h3>Cycle-aware, culture-aware</h3>
+        <p>Indian kitchens, festival calendars, working-parent schedules, NRI grocery lists — every plan starts from where you actually live.</p>
+      </div>
+      <div>
+        <h3>Evidence over trend</h3>
+        <p>No detox teas. No fads. Just steady, protocol-driven work that shows up on your bloodwork and in your mirror.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="scene" id="scene-2">
+    <div class="section-head">
+      <p class="eyebrow"><span></span> Care model</p>
+      <h2>Three touch-points, every week.</h2>
+    </div>
+    <div class="two-col">
+      <div>
+        <h3>WhatsApp accountability</h3>
+        <p>Meal photo check-ins, daily nudges, quick swaps when your plan meets real life.</p>
+      </div>
+      <div>
+        <h3>Bi-weekly reviews</h3>
+        <p>Weight, waist, energy, sleep and labs — reviewed and re-plotted so the plan evolves with you.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="scene" id="scene-3">
+    <div class="section-head center">
+      <p class="eyebrow"><span></span> Featured in</p>
+      <h2>India Today · Femina · The Better India · WebMD</h2>
+      <p class="sub">Regularly quoted on PCOD, diabetes reversal, and everyday Indian nutrition.</p>
+    </div>
+  </section>
+
+  <section class="scene" id="scene-4">
+    <div class="cta-block">
+      <p class="eyebrow"><span></span> Ready?</p>
+      <h2>Let&rsquo;s design your <em>next 90 days.</em></h2>
+      <div class="cta-row" style="justify-content:center;margin-top:28px">
+        <a href="contact.html" class="btn primary">Book a Consult</a>
+        <a href="programs.html" class="btn ghost">See Programs</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="foot-grid">
+      <div><h4>Dt. Archana <em>Batra</em></h4><p>Diet Clinic · Gurgaon, India</p></div>
+      <div><h5>Useful Links</h5><a href="about.html">About</a><a href="programs.html">Programs</a><a href="contact.html">Contact</a></div>
+      <div><h5>Programs</h5><a href="programs.html">Weight Loss</a><a href="programs.html">PCOD / PCOS</a><a href="programs.html">Diabetes</a></div>
+      <div><h5>Contact</h5><p>hello@dtarchanabatra.com</p><p>+91 · Gurgaon, HR</p></div>
+    </div>
+    <div class="foot-btm">© 2026 Dt. Archana Batra · Recreated with a 3D theme</div>
+  </footer>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="../js/scene.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>

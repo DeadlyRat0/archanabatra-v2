@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Programs — Dt. Archana Batra</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+<div id="loader" aria-hidden="true">
+  <div class="loader-ring"></div>
+  <div class="loader-txt">Loading programs…</div>
+</div>
+
+<div id="stage">
+  <canvas id="c"></canvas>
+  <div class="stage-vignette"></div>
+  <div class="stage-grain"></div>
+</div>
+
+<aside class="rail" aria-hidden="true">
+  <ol>
+    <li data-scene="0"><span></span>Overview</li>
+    <li data-scene="1"><span></span>Metabolic</li>
+    <li data-scene="2"><span></span>Life-stage</li>
+    <li data-scene="3"><span></span>Wellness</li>
+    <li data-scene="4"><span></span>Begin</li>
+  </ol>
+</aside>
+
+<header class="nav">
+  <a class="brand" href="../index.html">
+    <span class="brand-mark">
+      <svg viewBox="0 0 40 40" width="34" height="34"><defs><linearGradient id="lg1" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#7be495"/><stop offset="1" stop-color="#2a9d8f"/></linearGradient></defs><path fill="url(#lg1)" d="M20 3c9.4 0 17 7.6 17 17s-7.6 17-17 17S3 29.4 3 20 10.6 3 20 3zm-2 8v10.5h10.5A10.5 10.5 0 0 0 18 11z"/></svg>
+    </span>
+    <span class="brand-txt">Dt. Archana <em>Batra</em></span>
+  </a>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="programs.html">Programs</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html" class="cta">Book Consult →</a>
+  </nav>
+</header>
+
+<main class="scroll-wrap">
+  <section class="scene page-hero" id="scene-0">
+    <p class="eyebrow"><span></span> Twenty Programs</p>
+    <h1>Every plate, a <em>prescription</em>.</h1>
+    <p class="lede">Choose the program that matches your body&rsquo;s current chapter — each one is medically-informed, culturally-rooted, and quietly relentless about results.</p>
+  </section>
+
+  <section class="scene" id="scene-1">
+    <div class="section-head">
+      <p class="eyebrow"><span></span> Metabolic health</p>
+      <h2>For blood, sugar &amp; lipids.</h2>
+    </div>
+    <div class="programs-full">
+      <article><h3>PCOD / PCOS</h3><p>Balance insulin &amp; androgens; regulate the cycle without crash restrictions.</p></article>
+      <article><h3>Diabetes Reversal</h3><p>Low-GI Indian meals engineered around your HbA1c and medications.</p></article>
+      <article><h3>Thyroid Management</h3><p>Hypo/hyper protocols with the right selenium/iodine/iron balance.</p></article>
+      <article><h3>Cardiovascular Health</h3><p>DASH-inspired plans for BP, lipids and long-term heart resilience.</p></article>
+      <article><h3>Dyslipidemia</h3><p>Soluble-fibre first; move LDL down without gutting your calorie budget.</p></article>
+      <article><h3>Fatty Liver</h3><p>Reverse NAFLD with insulin-sensitising meal design and gentle deficit.</p></article>
+      <article><h3>High Uric Acid / Gout</h3><p>Purine-aware Indian menus that keep flare-ups at bay.</p></article>
+      <article><h3>Anti-Inflammatory</h3><p>Omega-3, polyphenol and gut-first strategies for chronic inflammation.</p></article>
+    </div>
+  </section>
+
+  <section class="scene" id="scene-2">
+    <div class="section-head">
+      <p class="eyebrow"><span></span> Life-stage</p>
+      <h2>For every chapter of the body.</h2>
+    </div>
+    <div class="programs-full">
+      <article><h3>Weight Loss</h3><p>Sustainable fat loss without hunger, plateaus or rebound.</p></article>
+      <article><h3>Weight Gain</h3><p>Lean, healthy gain — dense meals, not junk calories.</p></article>
+      <article><h3>Pregnancy Nutrition</h3><p>Trimester-specific micronutrients and safe weight targets.</p></article>
+      <article><h3>Post-Pregnancy &amp; Lactation</h3><p>Recover, lactate and regain strength with the right building blocks.</p></article>
+      <article><h3>Wedding Ready</h3><p>Timed 6–12 week arc: skin, silhouette, energy, sleep.</p></article>
+      <article><h3>Menopause</h3><p>Bone, mood, sleep and metabolism through the transition.</p></article>
+      <article><h3>Kids Nutrition</h3><p>Fussy-eater friendly, growth-tracked Indian meal plans.</p></article>
+    </div>
+  </section>
+
+  <section class="scene" id="scene-3">
+    <div class="section-head">
+      <p class="eyebrow"><span></span> Everyday wellness</p>
+      <h2>For gut, skin &amp; sleep.</h2>
+    </div>
+    <div class="programs-full">
+      <article><h3>Gut Reboot</h3><p>Prebiotics, probiotics and a bloat-first elimination phase.</p></article>
+      <article><h3>Skin &amp; Hair</h3><p>Collagen, biotin, zinc — glow that comes from within.</p></article>
+      <article><h3>Sleep &amp; Stress</h3><p>Adaptogen-supported meal design that stabilises your nervous system.</p></article>
+      <article><h3>General Well-being</h3><p>The everyday plan for people who just want to eat right.</p></article>
+    </div>
+  </section>
+
+  <section class="scene" id="scene-4">
+    <div class="cta-block">
+      <p class="eyebrow"><span></span> Pick your plate</p>
+      <h2>Not sure which one? <em>Let&rsquo;s talk.</em></h2>
+      <p class="sub">A 20-minute intake call is all we need to match you to the right program.</p>
+      <div class="cta-row" style="justify-content:center;margin-top:28px">
+        <a href="contact.html" class="btn primary">Book intake call</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="foot-grid">
+      <div><h4>Dt. Archana <em>Batra</em></h4><p>Diet Clinic · Gurgaon, India</p></div>
+      <div><h5>Useful Links</h5><a href="about.html">About</a><a href="programs.html">Programs</a><a href="contact.html">Contact</a></div>
+      <div><h5>Programs</h5><a href="programs.html">Weight Loss</a><a href="programs.html">PCOD / PCOS</a><a href="programs.html">Diabetes</a></div>
+      <div><h5>Contact</h5><p>hello@dtarchanabatra.com</p><p>+91 · Gurgaon, HR</p></div>
+    </div>
+    <div class="foot-btm">© 2026 Dt. Archana Batra · Recreated with a 3D theme</div>
+  </footer>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="../js/scene.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>

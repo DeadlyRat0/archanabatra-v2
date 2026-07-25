@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Contact — Dt. Archana Batra</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+<div id="loader" aria-hidden="true">
+  <div class="loader-ring"></div>
+  <div class="loader-txt">Opening the clinic doors…</div>
+</div>
+
+<div id="stage">
+  <canvas id="c"></canvas>
+  <div class="stage-vignette"></div>
+  <div class="stage-grain"></div>
+</div>
+
+<aside class="rail" aria-hidden="true">
+  <ol>
+    <li data-scene="0"><span></span>Hello</li>
+    <li data-scene="1"><span></span>Form</li>
+    <li data-scene="2"><span></span>Clinic</li>
+    <li data-scene="3"><span></span>FAQ</li>
+    <li data-scene="4"><span></span>Pulse</li>
+  </ol>
+</aside>
+
+<header class="nav">
+  <a class="brand" href="../index.html">
+    <span class="brand-mark">
+      <svg viewBox="0 0 40 40" width="34" height="34"><defs><linearGradient id="lg1" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#7be495"/><stop offset="1" stop-color="#2a9d8f"/></linearGradient></defs><path fill="url(#lg1)" d="M20 3c9.4 0 17 7.6 17 17s-7.6 17-17 17S3 29.4 3 20 10.6 3 20 3zm-2 8v10.5h10.5A10.5 10.5 0 0 0 18 11z"/></svg>
+    </span>
+    <span class="brand-txt">Dt. Archana <em>Batra</em></span>
+  </a>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="programs.html">Programs</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html" class="cta">Book Consult →</a>
+  </nav>
+</header>
+
+<main class="scroll-wrap">
+  <section class="scene page-hero" id="scene-0">
+    <p class="eyebrow"><span></span> Contact</p>
+    <h1>Let&rsquo;s design your<br/><em>next 90 days</em>.</h1>
+    <p class="lede">Tell us a little about your goals — we&rsquo;ll reply within one working day with a program recommendation and a consult slot.</p>
+  </section>
+
+  <section class="scene" id="scene-1">
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Book a consultation</h3>
+        <p>Fill this in and Archana&rsquo;s team will reach out on WhatsApp within 24 hours.</p>
+        <form onsubmit="event.preventDefault(); this.innerHTML='<h3 style=&quot;color:var(--mint);font-family:var(--serif)&quot;>Thank you — we&#39;ll be in touch ✓</h3><p style=&quot;color:var(--ink-dim);margin-top:8px&quot;>Check WhatsApp and email within one working day.</p>';">
+          <div class="field"><label>Full name</label><input type="text" required placeholder="Your name" /></div>
+          <div class="field"><label>Email</label><input type="email" required placeholder="your@email.com" /></div>
+          <div class="field"><label>WhatsApp number</label><input type="tel" required placeholder="+91 …" /></div>
+          <div class="field"><label>Interested program</label>
+            <select>
+              <option>Weight Loss</option>
+              <option>PCOD / PCOS</option>
+              <option>Diabetes</option>
+              <option>Thyroid</option>
+              <option>Pregnancy / Post-pregnancy</option>
+              <option>Kids Nutrition</option>
+              <option>General Wellness</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+          <div class="field"><label>Your goal</label><textarea placeholder="What do you want to change in the next 90 days?"></textarea></div>
+          <button type="submit" class="btn primary" style="width:100%;justify-content:center">Send request</button>
+        </form>
+      </div>
+
+      <div class="contact-card">
+        <h3>Or reach us directly</h3>
+        <p><strong style="color:var(--mint)">Email</strong><br/>hello@dtarchanabatra.com</p>
+        <p style="margin-top:14px"><strong style="color:var(--mint)">WhatsApp</strong><br/>+91 · Gurgaon, India</p>
+        <p style="margin-top:14px"><strong style="color:var(--mint)">Hours</strong><br/>Mon–Sat · 10:00 – 19:00 IST</p>
+        <p style="margin-top:14px"><strong style="color:var(--mint)">Location</strong><br/>DLF Phase 5, Gurgaon, Haryana — plus global online consults for NRIs.</p>
+        <div style="margin-top:24px;padding:20px;border:1px dashed var(--line);border-radius:14px">
+          <p style="color:var(--mint);font-size:12px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:8px">Prefer to chat now?</p>
+          <p style="font-family:var(--serif);font-size:22px">DM &ldquo;<em>plan</em>&rdquo; on WhatsApp — we&rsquo;ll take it from there.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="scene" id="scene-2">
+    <div class="section-head center">
+      <p class="eyebrow"><span></span> The clinic</p>
+      <h2>Warm, quiet, <em>evidence-first</em>.</h2>
+      <p class="sub">Every consultation begins with a full intake — history, labs, habits, kitchen. No two plans are alike.</p>
+    </div>
+  </section>
+
+  <section class="scene" id="scene-3">
+    <div class="section-head">
+      <p class="eyebrow"><span></span> FAQ</p>
+      <h2>Quick answers.</h2>
+    </div>
+    <div class="two-col">
+      <div>
+        <h3>How long is a program?</h3>
+        <p>Most start at 90 days. Chronic conditions (PCOD, diabetes, thyroid) benefit from 6–12 months of steady support.</p>
+      </div>
+      <div>
+        <h3>Do you work with NRIs?</h3>
+        <p>Yes — a significant part of the practice is online, across the US, UK, Middle East, Singapore and Australia.</p>
+      </div>
+      <div>
+        <h3>Will I need supplements?</h3>
+        <p>Only if your labs indicate a deficiency. Food comes first, always.</p>
+      </div>
+      <div>
+        <h3>Is the plan Indian-food friendly?</h3>
+        <p>That&rsquo;s the entire point. Dal, roti, sabzi, rice, curd — all present, all measured, all yours.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="scene" id="scene-4">
+    <div class="cta-block">
+      <p class="eyebrow"><span></span> Pulse</p>
+      <h2>Your health has a <em>heartbeat</em>.<br/>Let&rsquo;s tune it.</h2>
+      <p class="sub">One consult. One tailored plan. One life-long habit.</p>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="foot-grid">
+      <div><h4>Dt. Archana <em>Batra</em></h4><p>Diet Clinic · Gurgaon, India</p></div>
+      <div><h5>Useful Links</h5><a href="about.html">About</a><a href="programs.html">Programs</a><a href="contact.html">Contact</a></div>
+      <div><h5>Programs</h5><a href="programs.html">Weight Loss</a><a href="programs.html">PCOD / PCOS</a><a href="programs.html">Diabetes</a></div>
+      <div><h5>Contact</h5><p>hello@dtarchanabatra.com</p><p>+91 · Gurgaon, HR</p></div>
+    </div>
+    <div class="foot-btm">© 2026 Dt. Archana Batra · Recreated with a 3D theme</div>
+  </footer>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="../js/scene.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>
